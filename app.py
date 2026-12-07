@@ -59,7 +59,7 @@ CSS = """
 """
 
 
-with gr.Blocks(title="Canvas Critic") as demo:
+with gr.Blocks(title="Canvas Critic!") as demo:
     image_path_state = gr.State()
 
     with gr.Sidebar(width=420):
