@@ -58,7 +58,7 @@ jobs:
           region: ${{ env.GCP_REGION }}
           project_id: ${{ env.GCP_PROJECT_ID }}
           image: ${{ env.IMAGE }}
-          flags: --port=7860 --allow-unauthenticated
+          flags: --port=7860 --allow-unauthenticated --cpu=1 --memory=1Gi --concurrency=4
 
       - name: Report Cloud Run URL
         run: |
